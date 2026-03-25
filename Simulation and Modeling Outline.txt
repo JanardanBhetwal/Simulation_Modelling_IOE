@@ -1,0 +1,8 @@
+Simulation and Modeling(Practical)
+FM: 25 PM: 10
+
+Lab 1: Simulation of the chemical reaction
+Lab 2: Simulation of the RC amplifier circuit
+Lab 3: Generation of Random Number
+Lab 4: Simulation of Mass Spring System
+Lab 5: Simulation of the National Econometric System
